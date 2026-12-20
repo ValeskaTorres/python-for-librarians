@@ -1,94 +1,61 @@
-# 📚 Library Python Project
+# 📚 Python para Bibliotecas
 
-An introductory **Python** project developed in Google Colab, using a library context to practice fundamental programming concepts.
+**Português** · [English](README.en.md)
 
-The project was developed based on the material *Python for Librarians*, by librarian Fabiana Santos, and uses situations related to library routines to transform basic programming concepts into practical exercises.
+Projeto introdutório de **Python** no Google Colab que usa a rotina de uma biblioteca para
+praticar os fundamentos da programação: cadastro de livros, empréstimos, situação de devolução
+e cálculo de multa por atraso.
 
-## 🎯 Objective
+O projeto partiu do material *Python for Librarians*, da bibliotecária Fabiana Santos, e mostra
+como o conhecimento de Biblioteconomia pode ser a porta de entrada para a programação.
 
-The objective of this project is to develop and consolidate fundamental **Python** programming skills by relating programming concepts to situations within the field of Library Science, such as:
+## 🎯 Objetivo
 
-* book registration and identification;
-* author and publication year information;
-* loan management;
-* tracking loan status;
-* user interaction;
-* calculation of overdue fines.
+Consolidar os fundamentos de Python resolvendo situações reais de uma biblioteca:
 
-## 🛠️ Technologies and Concepts
+- registro e identificação de livros (título, autor, ano, disponibilidade);
+- controle de empréstimos e da situação de cada um;
+- interação com a pessoa usuária;
+- cálculo automático de multa por atraso.
 
-* **Python 3**
-* **Google Colab**
-* Variables and data types
-* Strings
-* Integers and floating-point numbers
-* Boolean values
-* Conditional statements (`if / else`)
-* Lists
-* For loops (`for`)
-* User input with `input()`
-* String formatting with **f-strings**
-* Mathematical operations
+## 🛠️ Tecnologias e conceitos
 
-## 📖 About the Project
+Python 3 · Google Colab · variáveis e tipos de dados · strings e f-strings · números inteiros e decimais ·
+valores booleanos · condicionais (`if / else`) · listas · laços (`for`) · entrada de dados com `input()` ·
+operações matemáticas
 
-The notebook begins with exercises involving the creation and use of variables, using book-related information such as title, author, publication year, and availability.
+## 💻 Exercício final: balcão de empréstimo
 
-The project then explores situations related to **book loans**, including user identification, loan duration, and return status. Conditional statements are used to determine different responses according to the loan situation.
-The project also includes exercises with **lists and loops**, allowing multiple book titles to be stored and iterated through.
-
-## 💻 Final Exercise: Circulation Desk
-
-As a practical exercise, a small **library circulation desk system** was developed.
-
-The program asks the user to provide:
-
-1. User's name;
-2. Book title;
-3. Number of overdue days;
-4. Daily fine amount.
-
-Based on this information, the program generates a loan summary and automatically calculates the fine when the book is overdue.
-
-### Example
+Um pequeno sistema de **balcão de circulação** pede o nome da pessoa usuária, o título do livro,
+os dias de atraso e o valor da multa diária. Em seguida, gera um resumo do empréstimo e calcula
+a multa quando há atraso. Exemplo de saída (traduzido; o notebook está em inglês):
 
 ```text
-CIRCULATION DESK
-User name: Juliana
-Book title: 1984
-Days overdue: 5
-Daily fine amount: $ 2
+BALCÃO DE EMPRÉSTIMO
+Nome da pessoa usuária: Juliana
+Título do livro: 1984
+Dias de atraso: 5
+Multa diária: R$ 2
 
-SUMMARY
-User: Juliana
-Book: 1984
-Status: 5 day(s) overdue.
-Estimated fine: $ 10.00
+RESUMO
+Usuária: Juliana
+Livro: 1984
+Situação: 5 dia(s) de atraso.
+Multa estimada: R$ 10,00
 ```
 
-This exercise demonstrates how basic programming concepts can be applied to solve a practical problem related to the management and circulation of library materials.
-
-## 📂 Project Structure
+## 📂 Estrutura
 
 ```text
-Library_01_ValeskaTorres.ipynb
+Library_01_ValeskaTorres.ipynb   # notebook com o código e os resultados
 ```
 
-The project is organized as a Jupyter/Google Colab notebook, allowing both the source code and its execution results to be viewed.
+## 🚀 O que aprendi
 
-## 🚀 Key Learnings
+Este foi o meu primeiro passo em programação. Usar a rotina de uma biblioteca, que eu conheço
+bem, deixou cada conceito concreto: uma lista vira um acervo, uma condicional vira a regra de
+devolução. Foi o começo da ponte entre a Biblioteconomia e a análise de dados.
 
-This project represents an initial step in developing programming skills, particularly in using **Python to solve contextualized problems in Library Science and Information Science**.
+## 👩🏻‍💻 Autora
 
-The experience also demonstrates how domain knowledge in information and libraries can be used as a foundation for developing technological skills.
-
-## 👩🏻‍💻 Author
-
-**Valeska Torres**
-
-Library Science & Information Science | Python | Data & Information
-
----
-
-⭐ Project developed as part of a learning journey in Python applied to the library context.
-
+**Valeska Torres** · Biblioteconomia | Python | Dados e Informação
